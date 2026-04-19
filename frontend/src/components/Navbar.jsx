@@ -37,7 +37,7 @@ const Navbar = () => {
               Login
             </Link>
           ) : (
-            <div className="d-flex align-items-center gap-2">
+            <div className="nav-user-actions">
               <Link to="/me" className="btn btn-light btn-sm">
                 {user?.name || "Profile"}
               </Link>

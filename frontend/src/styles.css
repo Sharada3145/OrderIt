@@ -21,6 +21,10 @@ body {
   min-height: calc(100vh - 76px);
 }
 
+.mobile-bottom-nav {
+  display: none;
+}
+
 .top-nav {
   background: linear-gradient(120deg, #1f1912, #3b2e1f);
   padding: 14px 0;
@@ -66,6 +70,14 @@ body {
   gap: 12px;
 }
 
+.nav-user-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .cart-chip {
   color: #fff;
   text-decoration: none;
@@ -100,6 +112,10 @@ body {
   gap: 10px;
   flex-wrap: wrap;
   margin-bottom: 16px;
+}
+
+.filter-row .btn {
+  white-space: nowrap;
 }
 
 .restaurant-grid {
@@ -332,6 +348,27 @@ body {
   padding: 10px;
 }
 
+.cart-item-info h6 {
+  margin-bottom: 4px;
+}
+
+.cart-item-info p {
+  margin: 0;
+  color: #5b4a34;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.checkout-card {
+  position: sticky;
+  top: 92px;
+}
+
 .cart-row img {
   width: 90px;
   height: 70px;
@@ -375,8 +412,21 @@ body {
 }
 
 @media (max-width: 768px) {
+  .main-shell {
+    min-height: calc(100vh - 68px);
+    padding-bottom: 88px;
+  }
+
+  .top-nav {
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 101;
+  }
+
   .nav-inner {
     flex-wrap: wrap;
+    row-gap: 10px;
   }
 
   .search-box {
@@ -384,11 +434,181 @@ body {
     width: 100%;
   }
 
+  .search-box .btn {
+    padding-inline: 14px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-actions .btn,
+  .nav-user-actions .btn,
+  .cart-chip {
+    min-height: 40px;
+  }
+
+  .nav-user-actions {
+    justify-content: flex-start;
+  }
+
+  .hero-panel {
+    padding: 18px;
+  }
+
+  .filter-row .btn {
+    flex: 1 1 150px;
+  }
+
+  .restaurant-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .restaurant-card img {
+    height: 170px;
+  }
+
   .restaurant-header {
     grid-template-columns: 1fr;
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .restaurant-header img {
+    height: 200px;
+  }
+
+  .utility-info-row {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 12px;
+  }
+
+  .utility-actions .btn {
+    width: 100%;
+  }
+
+  .menu-filter-bar .btn {
+    flex: 1 1 130px;
+    min-height: 42px;
+  }
+
+  .food-card .btn,
+  .qty-box button,
+  .utility-actions .btn {
+    min-height: 40px;
   }
 
   .cart-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: 72px 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .cart-row img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .cart-item-info {
+    grid-column: 2 / 3;
+  }
+
+  .cart-item-controls {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .checkout-card {
+    position: static;
+  }
+
+  .checkout-card input {
+    margin-bottom: 8px;
+  }
+
+  .auth-wrap {
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .auth-card {
+    border-radius: 12px;
+    padding: 16px;
+  }
+
+  .mobile-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    background: #fff8ec;
+    border-top: 1px solid #e8d8bd;
+    box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.08);
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    z-index: 120;
+  }
+
+  .mobile-bottom-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-decoration: none;
+    color: #6a5235;
+    font-size: 0.74rem;
+    font-weight: 600;
+    border-radius: 10px;
+    min-height: 56px;
+  }
+
+  .mobile-bottom-nav-item-active {
+    color: #1f1912;
+    background: #f2dfbb;
+  }
+
+  .mobile-icon-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+  }
+
+  .mobile-badge {
+    position: absolute;
+    top: -8px;
+    right: -11px;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: #bf3604;
+    color: #fff;
+    font-size: 0.68rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+  }
+}
+
+@media (max-width: 576px) {
+  .top-nav .nav-actions {
+    display: none;
+  }
+
+  .top-nav .nav-inner {
+    row-gap: 8px;
+  }
+
+  .top-nav .search-box input {
+    min-height: 42px;
   }
 }

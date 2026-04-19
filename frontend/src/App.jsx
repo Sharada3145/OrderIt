@@ -1,6 +1,7 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import MobileBottomNav from "./components/MobileBottomNav";
 
 const App = () => (
   <>
@@ -8,6 +9,7 @@ const App = () => (
     <main className="main-shell">
       <Outlet />
     </main>
+    <MobileBottomNav />
   </>
 );
 

@@ -60,40 +60,42 @@ const Cart = () => {
             {cart.items.filter((item) => item.foodItem).map((item) => (
               <div className="cart-row" key={item.foodItem._id}>
                 <img src={item.foodItem.images?.[0]?.url} alt={item.foodItem.name} />
-                <div>
+                <div className="cart-item-info">
                   <h6>{item.foodItem.name}</h6>
                   <p>${item.foodItem.price.toFixed(2)}</p>
                 </div>
-                <div className="qty-box">
+                <div className="cart-item-controls">
+                  <div className="qty-box">
+                    <button
+                      onClick={() =>
+                        dispatch(
+                          updateCartItem({
+                            foodItemId: item.foodItem._id,
+                            quantity: Math.max(1, item.quantity - 1)
+                          })
+                        )
+                      }
+                    >
+                      -
+                    </button>
+                    <span>{item.quantity}</span>
+                    <button
+                      onClick={() =>
+                        dispatch(
+                          updateCartItem({ foodItemId: item.foodItem._id, quantity: item.quantity + 1 })
+                        )
+                      }
+                    >
+                      +
+                    </button>
+                  </div>
                   <button
-                    onClick={() =>
-                      dispatch(
-                        updateCartItem({
-                          foodItemId: item.foodItem._id,
-                          quantity: Math.max(1, item.quantity - 1)
-                        })
-                      )
-                    }
+                    className="btn btn-sm btn-outline-danger"
+                    onClick={() => dispatch(deleteCartItem(item.foodItem._id))}
                   >
-                    -
-                  </button>
-                  <span>{item.quantity}</span>
-                  <button
-                    onClick={() =>
-                      dispatch(
-                        updateCartItem({ foodItemId: item.foodItem._id, quantity: item.quantity + 1 })
-                      )
-                    }
-                  >
-                    +
+                    Remove
                   </button>
                 </div>
-                <button
-                  className="btn btn-sm btn-outline-danger"
-                  onClick={() => dispatch(deleteCartItem(item.foodItem._id))}
-                >
-                  Remove
-                </button>
               </div>
             ))}
             {cart.items.some((item) => !item.foodItem) && (
