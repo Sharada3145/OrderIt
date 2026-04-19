@@ -1,0 +1,218 @@
+[
+  {
+    "restaurantName": "Green Bowl",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Avocado Crunch Salad",
+      "price": 11.99,
+      "description": "Fresh greens, avocado, toasted seeds, citrus dressing.",
+      "isVeg": true,
+      "ratings": 4.7,
+      "stock": 40,
+      "images": [
+        {
+          "public_id": "web/avocado-crunch-salad",
+          "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Green Bowl",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Teriyaki Tofu Bowl",
+      "price": 13.49,
+      "description": "Tofu, jasmine rice, edamame, teriyaki glaze.",
+      "isVeg": true,
+      "ratings": 4.5,
+      "stock": 30,
+      "images": [
+        {
+          "public_id": "web/teriyaki-tofu-bowl",
+          "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Green Bowl",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Pesto Veggie Pasta",
+      "price": 12.75,
+      "description": "Whole wheat pasta, basil pesto, zucchini and cherry tomato.",
+      "isVeg": true,
+      "ratings": 4.4,
+      "stock": 24,
+      "images": [
+        {
+          "public_id": "web/pesto-veggie-pasta",
+          "url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Smoke & Spice",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Smoked Beef Burger",
+      "price": 14.99,
+      "description": "Smoked patty, cheddar, caramelized onion, brioche bun.",
+      "isVeg": false,
+      "ratings": 4.6,
+      "stock": 35,
+      "images": [
+        {
+          "public_id": "web/smoked-beef-burger",
+          "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Smoke & Spice",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Woodfire Chicken Pizza",
+      "price": 16.25,
+      "description": "Thin crust pizza with grilled chicken and basil.",
+      "isVeg": false,
+      "ratings": 4.4,
+      "stock": 25,
+      "images": [
+        {
+          "public_id": "web/woodfire-chicken-pizza",
+          "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Smoke & Spice",
+    "category": "Chef Picks",
+    "item": {
+      "name": "Grilled Paneer Wrap",
+      "price": 10.99,
+      "description": "Char-grilled paneer, onion slaw, mint yogurt sauce.",
+      "isVeg": true,
+      "ratings": 4.2,
+      "stock": 20,
+      "images": [
+        {
+          "public_id": "web/grilled-paneer-wrap",
+          "url": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Urban Tandoor",
+    "category": "Signature Plates",
+    "item": {
+      "name": "Butter Chicken",
+      "price": 15.49,
+      "description": "Creamy tomato curry, grilled chicken, fragrant spices.",
+      "isVeg": false,
+      "ratings": 4.8,
+      "stock": 32,
+      "images": [
+        {
+          "public_id": "web/butter-chicken",
+          "url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Urban Tandoor",
+    "category": "Signature Plates",
+    "item": {
+      "name": "Tandoori Platter",
+      "price": 18.99,
+      "description": "Chicken tikka, seekh kebab, mint chutney, naan.",
+      "isVeg": false,
+      "ratings": 4.7,
+      "stock": 18,
+      "images": [
+        {
+          "public_id": "web/tandoori-platter",
+          "url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Urban Tandoor",
+    "category": "Signature Plates",
+    "item": {
+      "name": "Paneer Tikka",
+      "price": 12.49,
+      "description": "Charred cottage cheese cubes with peppers and masala.",
+      "isVeg": true,
+      "ratings": 4.5,
+      "stock": 22,
+      "images": [
+        {
+          "public_id": "web/paneer-tikka",
+          "url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Coastal Spoon",
+    "category": "Seafood & More",
+    "item": {
+      "name": "Garlic Butter Shrimp",
+      "price": 17.5,
+      "description": "Pan-seared shrimp in garlic butter with herbed rice.",
+      "isVeg": false,
+      "ratings": 4.6,
+      "stock": 20,
+      "images": [
+        {
+          "public_id": "web/garlic-butter-shrimp",
+          "url": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Coastal Spoon",
+    "category": "Seafood & More",
+    "item": {
+      "name": "Lemon Herb Salmon",
+      "price": 19.25,
+      "description": "Roasted salmon fillet, lemon herb glaze, greens.",
+      "isVeg": false,
+      "ratings": 4.7,
+      "stock": 16,
+      "images": [
+        {
+          "public_id": "web/lemon-herb-salmon",
+          "url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "restaurantName": "Coastal Spoon",
+    "category": "Seafood & More",
+    "item": {
+      "name": "Veggie Sushi Roll",
+      "price": 11.25,
+      "description": "Cucumber, avocado and carrot sushi with soy dip.",
+      "isVeg": true,
+      "ratings": 4.3,
+      "stock": 28,
+      "images": [
+        {
+          "public_id": "web/veggie-sushi-roll",
+          "url": "https://images.unsplash.com/photo-1617196038438-3482fce94cb6?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  }
+]

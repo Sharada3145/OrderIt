@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Green Bowl",
+    "isVeg": true,
+    "address": "12 Park Street, Austin",
+    "phoneNumber": "+1 (512) 555-0141",
+    "ratings": 4.6,
+    "numOfReviews": 143,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -97.7431,
+        30.2672
+      ]
+    },
+    "images": [
+      {
+        "public_id": "web/green-bowl",
+        "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  },
+  {
+    "name": "Smoke & Spice",
+    "isVeg": false,
+    "address": "22 Lakeview Ave, Austin",
+    "phoneNumber": "+1 (512) 555-0188",
+    "ratings": 4.4,
+    "numOfReviews": 201,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -97.7512,
+        30.2747
+      ]
+    },
+    "images": [
+      {
+        "public_id": "web/smoke-spice",
+        "url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  },
+  {
+    "name": "Urban Tandoor",
+    "isVeg": false,
+    "address": "9 Riverside Drive, Austin",
+    "phoneNumber": "+1 (512) 555-0193",
+    "ratings": 4.5,
+    "numOfReviews": 168,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -97.7364,
+        30.2598
+      ]
+    },
+    "images": [
+      {
+        "public_id": "web/urban-tandoor",
+        "url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  },
+  {
+    "name": "Coastal Spoon",
+    "isVeg": false,
+    "address": "77 South Lamar Blvd, Austin",
+    "phoneNumber": "+1 (512) 555-0134",
+    "ratings": 4.3,
+    "numOfReviews": 122,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -97.7601,
+        30.2484
+      ]
+    },
+    "images": [
+      {
+        "public_id": "web/coastal-spoon",
+        "url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  }
+]
